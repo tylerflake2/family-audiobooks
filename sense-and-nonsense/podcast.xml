@@ -1,0 +1,593 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Sense and Nonsense - Irene King Read</title>
+    <link>https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/</link>
+    <atom:link href="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/podcast.xml" rel="self" type="application/rss+xml"/>
+    <language>en-us</language>
+    <description>Irene King Read&#x27;s own stories, from her early days in Coyote to family, faith, hard times and fun, told in her own words. Read by a computer voice, word for word as Grandma wrote it.</description>
+    <itunes:summary>Irene King Read&#x27;s own stories, from her early days in Coyote to family, faith, hard times and fun, told in her own words. Read by a computer voice, word for word as Grandma wrote it.</itunes:summary>
+    <itunes:author>Irene King Read</itunes:author>
+    <itunes:image href="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/cover-square.jpg"/>
+    <image><url>https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/cover-square.jpg</url><title>Sense and Nonsense</title><link>https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/</link></image>
+    <itunes:category text="Arts"><itunes:category text="Books"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+    <item>
+      <title>Early Days In Coyote</title>
+      <itunes:title>Early Days In Coyote</itunes:title>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 1 of 48: Early Days In Coyote</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/01-early-days-in-coyote.mp3" length="11371008" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-01</guid>
+      <pubDate>Fri, 02 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>1421</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>My First School Days</title>
+      <itunes:title>My First School Days</itunes:title>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 2 of 48: My First School Days</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/02-my-first-school-days.mp3" length="6352320" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-02</guid>
+      <pubDate>Sat, 03 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>794</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>A Winter At Fillmore</title>
+      <itunes:title>A Winter At Fillmore</itunes:title>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 3 of 48: A Winter At Fillmore</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/03-a-winter-at-fillmore.mp3" length="7035264" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-03</guid>
+      <pubDate>Sun, 04 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>879</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Growing Up In Coyote</title>
+      <itunes:title>Growing Up In Coyote</itunes:title>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 4 of 48: Growing Up In Coyote</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/04-growing-up-in-coyote.mp3" length="6184512" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-04</guid>
+      <pubDate>Mon, 05 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>773</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Music And Study In Provo</title>
+      <itunes:title>Music And Study In Provo</itunes:title>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 5 of 48: Music And Study In Provo</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/05-music-and-study-in-provo.mp3" length="4764288" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-05</guid>
+      <pubDate>Tue, 06 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>595</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>A Summer Interlude</title>
+      <itunes:title>A Summer Interlude</itunes:title>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 6 of 48: A Summer Interlude</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/06-a-summer-interlude.mp3" length="4184448" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-06</guid>
+      <pubDate>Wed, 07 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>523</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>I Meet That Man</title>
+      <itunes:title>I Meet That Man</itunes:title>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 7 of 48: I Meet That Man</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/07-i-meet-that-man.mp3" length="5475072" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-07</guid>
+      <pubDate>Thu, 08 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>684</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>From School Marm To Dairy Maid</title>
+      <itunes:title>From School Marm To Dairy Maid</itunes:title>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 8 of 48: From School Marm To Dairy Maid</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/08-from-school-marm-to-dairy-maid.mp3" length="999936" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-08</guid>
+      <pubDate>Fri, 09 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>124</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Love And Quarrels</title>
+      <itunes:title>Love And Quarrels</itunes:title>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 9 of 48: Love And Quarrels</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/09-love-and-quarrels.mp3" length="4360512" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-09</guid>
+      <pubDate>Sat, 10 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>545</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>From Miss To Mrs</title>
+      <itunes:title>From Miss To Mrs</itunes:title>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 10 of 48: From Miss To Mrs</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/10-from-miss-to-mrs.mp3" length="8591616" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-10</guid>
+      <pubDate>Sun, 11 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>1073</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Born, Our First Baby</title>
+      <itunes:title>Born, Our First Baby</itunes:title>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 11 of 48: Born, Our First Baby</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/11-born-our-first-baby.mp3" length="4570560" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-11</guid>
+      <pubDate>Mon, 12 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>571</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Events Of &#x27;97 And &#x27;98</title>
+      <itunes:title>Events Of &#x27;97 And &#x27;98</itunes:title>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 12 of 48: Events Of &#x27;97 And &#x27;98</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/12-events-of-97-and-98.mp3" length="5736576" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-12</guid>
+      <pubDate>Tue, 13 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>717</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Heart Ache And Tragedy</title>
+      <itunes:title>Heart Ache And Tragedy</itunes:title>
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 13 of 48: Heart Ache And Tragedy</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/13-heart-ache-and-tragedy.mp3" length="6733248" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-13</guid>
+      <pubDate>Wed, 14 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>841</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>More Heart Ache</title>
+      <itunes:title>More Heart Ache</itunes:title>
+      <itunes:episode>14</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 14 of 48: More Heart Ache</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/14-more-heart-ache.mp3" length="4740672" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-14</guid>
+      <pubDate>Thu, 15 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>592</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Big Move</title>
+      <itunes:title>The Big Move</itunes:title>
+      <itunes:episode>15</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 15 of 48: The Big Move</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/15-the-big-move.mp3" length="3742080" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-15</guid>
+      <pubDate>Fri, 16 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>467</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Life On The Harris Ranch</title>
+      <itunes:title>Life On The Harris Ranch</itunes:title>
+      <itunes:episode>16</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 16 of 48: Life On The Harris Ranch</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/16-life-on-the-harris-ranch.mp3" length="6077376" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-16</guid>
+      <pubDate>Sat, 17 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>759</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Sadness Comes Again</title>
+      <itunes:title>Sadness Comes Again</itunes:title>
+      <itunes:episode>17</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 17 of 48: Sadness Comes Again</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/17-sadness-comes-again.mp3" length="4776192" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-17</guid>
+      <pubDate>Sun, 18 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>597</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>In The Hills Of Idaho</title>
+      <itunes:title>In The Hills Of Idaho</itunes:title>
+      <itunes:episode>18</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 18 of 48: In The Hills Of Idaho</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/18-in-the-hills-of-idaho.mp3" length="4996416" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-18</guid>
+      <pubDate>Mon, 19 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>624</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>To A New Land</title>
+      <itunes:title>To A New Land</itunes:title>
+      <itunes:episode>19</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 19 of 48: To A New Land</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/19-to-a-new-land.mp3" length="6144768" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-19</guid>
+      <pubDate>Tue, 20 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>768</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Oreana Daze</title>
+      <itunes:title>Oreana Daze</itunes:title>
+      <itunes:episode>20</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 20 of 48: Oreana Daze</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/20-oreana-daze.mp3" length="1992000" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-20</guid>
+      <pubDate>Wed, 21 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>249</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>At Home In Owyhee</title>
+      <itunes:title>At Home In Owyhee</itunes:title>
+      <itunes:episode>21</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 21 of 48: At Home In Owyhee</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/21-at-home-in-owyhee.mp3" length="4044672" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-21</guid>
+      <pubDate>Thu, 22 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>505</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Life On The Z Bar</title>
+      <itunes:title>Life On The Z Bar</itunes:title>
+      <itunes:episode>22</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 22 of 48: Life On The Z Bar</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/22-life-on-the-z-bar.mp3" length="7692480" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-22</guid>
+      <pubDate>Fri, 23 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>961</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Born A Son</title>
+      <itunes:title>Born A Son</itunes:title>
+      <itunes:episode>23</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 23 of 48: Born A Son</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/23-born-a-son.mp3" length="3657984" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-23</guid>
+      <pubDate>Sat, 24 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>457</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Our Indian Friends</title>
+      <itunes:title>Our Indian Friends</itunes:title>
+      <itunes:episode>24</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 24 of 48: Our Indian Friends</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/24-our-indian-friends.mp3" length="5286912" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-24</guid>
+      <pubDate>Sun, 25 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>660</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Our Expanding Family</title>
+      <itunes:title>Our Expanding Family</itunes:title>
+      <itunes:episode>25</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 25 of 48: Our Expanding Family</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/25-our-expanding-family.mp3" length="3434880" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-25</guid>
+      <pubDate>Mon, 26 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>429</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Interval At Oakley</title>
+      <itunes:title>Interval At Oakley</itunes:title>
+      <itunes:episode>26</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 26 of 48: Interval At Oakley</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/26-interval-at-oakley.mp3" length="5850240" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-26</guid>
+      <pubDate>Tue, 27 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>731</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Rural Free Delivery</title>
+      <itunes:title>Rural Free Delivery</itunes:title>
+      <itunes:episode>27</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 27 of 48: Rural Free Delivery</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/27-rural-free-delivery.mp3" length="3457536" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-27</guid>
+      <pubDate>Wed, 28 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>432</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Fun, Frolic, Romance</title>
+      <itunes:title>Fun, Frolic, Romance</itunes:title>
+      <itunes:episode>28</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 28 of 48: Fun, Frolic, Romance</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/28-fun-frolic-romance.mp3" length="4445568" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-28</guid>
+      <pubDate>Thu, 29 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>555</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>From Mother-In-Law To Grandma</title>
+      <itunes:title>From Mother-In-Law To Grandma</itunes:title>
+      <itunes:episode>29</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 29 of 48: From Mother-In-Law To Grandma</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/29-from-mother-in-law-to-grandma.mp3" length="3471360" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-29</guid>
+      <pubDate>Fri, 30 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>433</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>I Become A Columnist</title>
+      <itunes:title>I Become A Columnist</itunes:title>
+      <itunes:episode>30</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 30 of 48: I Become A Columnist</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/30-i-become-a-columnist.mp3" length="7306560" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-30</guid>
+      <pubDate>Sat, 31 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>913</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>History And Poetry</title>
+      <itunes:title>History And Poetry</itunes:title>
+      <itunes:episode>31</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 31 of 48: History And Poetry</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/31-history-and-poetry.mp3" length="10533312" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-31</guid>
+      <pubDate>Sun, 01 Feb 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>1316</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Adieu To Oreana</title>
+      <itunes:title>Adieu To Oreana</itunes:title>
+      <itunes:episode>32</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 32 of 48: Adieu To Oreana</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/32-adieu-to-oreana.mp3" length="5973504" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-32</guid>
+      <pubDate>Mon, 02 Feb 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>746</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>A New And Different Life</title>
+      <itunes:title>A New And Different Life</itunes:title>
+      <itunes:episode>33</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 33 of 48: A New And Different Life</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/33-a-new-and-different-life.mp3" length="6626304" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-33</guid>
+      <pubDate>Tue, 03 Feb 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>828</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Farming Near Nampa</title>
+      <itunes:title>Farming Near Nampa</itunes:title>
+      <itunes:episode>34</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 34 of 48: Farming Near Nampa</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/34-farming-near-nampa.mp3" length="5130624" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-34</guid>
+      <pubDate>Wed, 04 Feb 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>641</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Loved Ones Lost</title>
+      <itunes:title>Loved Ones Lost</itunes:title>
+      <itunes:episode>35</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 35 of 48: Loved Ones Lost</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/35-loved-ones-lost.mp3" length="4000128" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-35</guid>
+      <pubDate>Thu, 05 Feb 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>500</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>My Church Busy-Ness</title>
+      <itunes:title>My Church Busy-Ness</itunes:title>
+      <itunes:episode>36</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 36 of 48: My Church Busy-Ness</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/36-my-church-busy-ness.mp3" length="5972160" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-36</guid>
+      <pubDate>Fri, 06 Feb 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>746</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Homecoming At Old Coyote</title>
+      <itunes:title>Homecoming At Old Coyote</itunes:title>
+      <itunes:episode>37</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 37 of 48: Homecoming At Old Coyote</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/37-homecoming-at-old-coyote.mp3" length="5226048" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-37</guid>
+      <pubDate>Sat, 07 Feb 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>653</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Boise Move</title>
+      <itunes:title>The Boise Move</itunes:title>
+      <itunes:episode>38</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 38 of 48: The Boise Move</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/38-the-boise-move.mp3" length="4479552" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-38</guid>
+      <pubDate>Sun, 08 Feb 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>559</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>1941 - Year Of Sorrow</title>
+      <itunes:title>1941 - Year Of Sorrow</itunes:title>
+      <itunes:episode>39</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 39 of 48: 1941 - Year Of Sorrow</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/39-1941-year-of-sorrow.mp3" length="2842944" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-39</guid>
+      <pubDate>Mon, 09 Feb 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>355</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>War Prisoner Years</title>
+      <itunes:title>War Prisoner Years</itunes:title>
+      <itunes:episode>40</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 40 of 48: War Prisoner Years</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/40-war-prisoner-years.mp3" length="5660928" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-40</guid>
+      <pubDate>Tue, 10 Feb 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>707</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Joyous Reunion</title>
+      <itunes:title>Joyous Reunion</itunes:title>
+      <itunes:episode>41</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 41 of 48: Joyous Reunion</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/41-joyous-reunion.mp3" length="6614592" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-41</guid>
+      <pubDate>Wed, 11 Feb 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>826</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Our Golden Anniversary</title>
+      <itunes:title>Our Golden Anniversary</itunes:title>
+      <itunes:episode>42</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 42 of 48: Our Golden Anniversary</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/42-our-golden-anniversary.mp3" length="2336448" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-42</guid>
+      <pubDate>Thu, 12 Feb 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>292</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Days Of &#x27;47</title>
+      <itunes:title>Days Of &#x27;47</itunes:title>
+      <itunes:episode>43</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 43 of 48: Days Of &#x27;47</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/43-days-of-47.mp3" length="3529344" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-43</guid>
+      <pubDate>Fri, 13 Feb 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>441</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>From Wife To Widow</title>
+      <itunes:title>From Wife To Widow</itunes:title>
+      <itunes:episode>44</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 44 of 48: From Wife To Widow</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/44-from-wife-to-widow.mp3" length="10702656" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-44</guid>
+      <pubDate>Sat, 14 Feb 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>1337</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Beginning Life Alone</title>
+      <itunes:title>Beginning Life Alone</itunes:title>
+      <itunes:episode>45</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 45 of 48: Beginning Life Alone</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/45-beginning-life-alone.mp3" length="9287040" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-45</guid>
+      <pubDate>Sun, 15 Feb 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>1160</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Shock And Sorrow</title>
+      <itunes:title>Shock And Sorrow</itunes:title>
+      <itunes:episode>46</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 46 of 48: Shock And Sorrow</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/46-shock-and-sorrow.mp3" length="4876032" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-46</guid>
+      <pubDate>Mon, 16 Feb 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>609</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>My Octogenarian Years</title>
+      <itunes:title>My Octogenarian Years</itunes:title>
+      <itunes:episode>47</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 47 of 48: My Octogenarian Years</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/47-my-octogenarian-years.mp3" length="8376192" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-47</guid>
+      <pubDate>Tue, 17 Feb 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>1047</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The End -- Honest</title>
+      <itunes:title>The End -- Honest</itunes:title>
+      <itunes:episode>48</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Sense and Nonsense, part 48 of 48: The End -- Honest</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/sense-and-nonsense/48-the-end-honest.mp3" length="21963264" type="audio/mpeg"/>
+      <guid isPermaLink="false">sense-and-nonsense-48</guid>
+      <pubDate>Wed, 18 Feb 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>2745</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
