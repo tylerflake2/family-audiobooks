@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Out of Darkness into Light - Joel White Flake</title>
+    <link>https://tylerflake2.github.io/family-audiobooks/out-of-darkness-into-light/</link>
+    <atom:link href="https://tylerflake2.github.io/family-audiobooks/out-of-darkness-into-light/podcast.xml" rel="self" type="application/rss+xml"/>
+    <language>en-us</language>
+    <description>Joel White Flake tells of his boyhood and cowboy days around Snowflake, Old Mexico and the reservation, his family, hard times in the cattle business, his mission and temple work. Read by a computer voice, word for word as Joel wrote it.</description>
+    <itunes:summary>Joel White Flake tells of his boyhood and cowboy days around Snowflake, Old Mexico and the reservation, his family, hard times in the cattle business, his mission and temple work. Read by a computer voice, word for word as Joel wrote it.</itunes:summary>
+    <itunes:author>Joel White Flake</itunes:author>
+    <itunes:image href="https://tylerflake2.github.io/family-audiobooks/out-of-darkness-into-light/cover-square.jpg"/>
+    <image><url>https://tylerflake2.github.io/family-audiobooks/out-of-darkness-into-light/cover-square.jpg</url><title>Out of Darkness into Light</title><link>https://tylerflake2.github.io/family-audiobooks/out-of-darkness-into-light/</link></image>
+    <itunes:category text="Arts"><itunes:category text="Books"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+    <item>
+      <title>Part 1: Boyhood and Cowboy Days</title>
+      <itunes:title>Part 1: Boyhood and Cowboy Days</itunes:title>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Out of Darkness into Light, part 1 of 8: Part 1: Boyhood and Cowboy Days</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/out-of-darkness-into-light/01-part-1-boyhood-and-cowboy-days.mp3" length="6785664" type="audio/mpeg"/>
+      <guid isPermaLink="false">out-of-darkness-into-light-01</guid>
+      <pubDate>Fri, 02 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>848</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Part 2: Old Mexico and the Reservation</title>
+      <itunes:title>Part 2: Old Mexico and the Reservation</itunes:title>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Out of Darkness into Light, part 2 of 8: Part 2: Old Mexico and the Reservation</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/out-of-darkness-into-light/02-part-2-old-mexico-and-the-reservation.mp3" length="7911552" type="audio/mpeg"/>
+      <guid isPermaLink="false">out-of-darkness-into-light-02</guid>
+      <pubDate>Sat, 03 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>988</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Part 3: Marriage to Lucy</title>
+      <itunes:title>Part 3: Marriage to Lucy</itunes:title>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Out of Darkness into Light, part 3 of 8: Part 3: Marriage to Lucy</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/out-of-darkness-into-light/03-part-3-marriage-to-lucy.mp3" length="8615424" type="audio/mpeg"/>
+      <guid isPermaLink="false">out-of-darkness-into-light-03</guid>
+      <pubDate>Sun, 04 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>1076</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Part 4: Elsie and the Family Years</title>
+      <itunes:title>Part 4: Elsie and the Family Years</itunes:title>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Out of Darkness into Light, part 4 of 8: Part 4: Elsie and the Family Years</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/out-of-darkness-into-light/04-part-4-elsie-and-the-family-years.mp3" length="7025856" type="audio/mpeg"/>
+      <guid isPermaLink="false">out-of-darkness-into-light-04</guid>
+      <pubDate>Mon, 05 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>878</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Part 5: Cattle Hard Times and the Indian Mission</title>
+      <itunes:title>Part 5: Cattle Hard Times and the Indian Mission</itunes:title>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Out of Darkness into Light, part 5 of 8: Part 5: Cattle Hard Times and the Indian Mission</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/out-of-darkness-into-light/05-part-5-cattle-hard-times-and-the-indian-mission.mp3" length="7006848" type="audio/mpeg"/>
+      <guid isPermaLink="false">out-of-darkness-into-light-05</guid>
+      <pubDate>Tue, 06 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>875</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Part 6: Temple Work and Losing Elsie</title>
+      <itunes:title>Part 6: Temple Work and Losing Elsie</itunes:title>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Out of Darkness into Light, part 6 of 8: Part 6: Temple Work and Losing Elsie</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/out-of-darkness-into-light/06-part-6-temple-work-and-losing-elsie.mp3" length="8692224" type="audio/mpeg"/>
+      <guid isPermaLink="false">out-of-darkness-into-light-06</guid>
+      <pubDate>Wed, 07 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>1086</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Part 7: Life with Clara</title>
+      <itunes:title>Part 7: Life with Clara</itunes:title>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Out of Darkness into Light, part 7 of 8: Part 7: Life with Clara</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/out-of-darkness-into-light/07-part-7-life-with-clara.mp3" length="5198016" type="audio/mpeg"/>
+      <guid isPermaLink="false">out-of-darkness-into-light-07</guid>
+      <pubDate>Thu, 08 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>649</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Addendum</title>
+      <itunes:title>Addendum</itunes:title>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Out of Darkness into Light, part 8 of 8: Addendum</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/out-of-darkness-into-light/08-addendum.mp3" length="5965824" type="audio/mpeg"/>
+      <guid isPermaLink="false">out-of-darkness-into-light-08</guid>
+      <pubDate>Fri, 09 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>745</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
