@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Of Pioneers and Prophets - Carol Read Flake</title>
+    <link>https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/</link>
+    <atom:link href="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/podcast.xml" rel="self" type="application/rss+xml"/>
+    <language>en-us</language>
+    <description>Carol Read Flake&#x27;s 1974 history of the Read and Flake families, from their pioneer beginnings to the Mexican colonies and the heritage they left. Read by a computer voice, word for word as Carol wrote it.</description>
+    <itunes:summary>Carol Read Flake&#x27;s 1974 history of the Read and Flake families, from their pioneer beginnings to the Mexican colonies and the heritage they left. Read by a computer voice, word for word as Carol wrote it.</itunes:summary>
+    <itunes:author>Carol Read Flake</itunes:author>
+    <itunes:image href="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/cover-square.jpg"/>
+    <image><url>https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/cover-square.jpg</url><title>Of Pioneers and Prophets</title><link>https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/</link></image>
+    <itunes:category text="Arts"><itunes:category text="Books"/></itunes:category>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>serial</itunes:type>
+    <item>
+      <title>Foreword</title>
+      <itunes:title>Foreword</itunes:title>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Of Pioneers and Prophets, part 1 of 26: Foreword</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/00-foreword.mp3" length="12285312" type="audio/mpeg"/>
+      <guid isPermaLink="false">of-pioneers-and-prophets-01</guid>
+      <pubDate>Fri, 02 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>1535</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Preface</title>
+      <itunes:title>Preface</itunes:title>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Of Pioneers and Prophets, part 2 of 26: Preface</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/01-preface.mp3" length="2012352" type="audio/mpeg"/>
+      <guid isPermaLink="false">of-pioneers-and-prophets-02</guid>
+      <pubDate>Sat, 03 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>251</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Chapter 1: The Key Is Turned</title>
+      <itunes:title>Chapter 1: The Key Is Turned</itunes:title>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Of Pioneers and Prophets, part 3 of 26: Chapter 1: The Key Is Turned</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/02-chapter-1-the-key-is-turned.mp3" length="6433728" type="audio/mpeg"/>
+      <guid isPermaLink="false">of-pioneers-and-prophets-03</guid>
+      <pubDate>Sun, 04 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>804</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Chapter 2: The Gateway Entered</title>
+      <itunes:title>Chapter 2: The Gateway Entered</itunes:title>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Of Pioneers and Prophets, part 4 of 26: Chapter 2: The Gateway Entered</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/03-chapter-2-the-gateway-entered.mp3" length="7724928" type="audio/mpeg"/>
+      <guid isPermaLink="false">of-pioneers-and-prophets-04</guid>
+      <pubDate>Mon, 05 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>965</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Chapter 3: A Dream Is Cherished</title>
+      <itunes:title>Chapter 3: A Dream Is Cherished</itunes:title>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Of Pioneers and Prophets, part 5 of 26: Chapter 3: A Dream Is Cherished</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/04-chapter-3-a-dream-is-cherished.mp3" length="7862592" type="audio/mpeg"/>
+      <guid isPermaLink="false">of-pioneers-and-prophets-05</guid>
+      <pubDate>Tue, 06 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>982</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Chapter 4: Fulfillment Waits</title>
+      <itunes:title>Chapter 4: Fulfillment Waits</itunes:title>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Of Pioneers and Prophets, part 6 of 26: Chapter 4: Fulfillment Waits</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/05-chapter-4-fulfillment-waits.mp3" length="10102848" type="audio/mpeg"/>
+      <guid isPermaLink="false">of-pioneers-and-prophets-06</guid>
+      <pubDate>Wed, 07 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>1262</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Chapter 5: A Time of Trial</title>
+      <itunes:title>Chapter 5: A Time of Trial</itunes:title>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Of Pioneers and Prophets, part 7 of 26: Chapter 5: A Time of Trial</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/06-chapter-5-a-time-of-trial.mp3" length="8190144" type="audio/mpeg"/>
+      <guid isPermaLink="false">of-pioneers-and-prophets-07</guid>
+      <pubDate>Thu, 08 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>1023</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Chapter 6: The Faithful</title>
+      <itunes:title>Chapter 6: The Faithful</itunes:title>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Of Pioneers and Prophets, part 8 of 26: Chapter 6: The Faithful</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/07-chapter-6-the-faithful.mp3" length="12798144" type="audio/mpeg"/>
+      <guid isPermaLink="false">of-pioneers-and-prophets-08</guid>
+      <pubDate>Fri, 09 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>1599</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Chapter 7: And the Valiant</title>
+      <itunes:title>Chapter 7: And the Valiant</itunes:title>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Of Pioneers and Prophets, part 9 of 26: Chapter 7: And the Valiant</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/08-chapter-7-and-the-valiant.mp3" length="8843520" type="audio/mpeg"/>
+      <guid isPermaLink="false">of-pioneers-and-prophets-09</guid>
+      <pubDate>Sat, 10 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>1105</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Chapter 8: In the Cause of Christ</title>
+      <itunes:title>Chapter 8: In the Cause of Christ</itunes:title>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Of Pioneers and Prophets, part 10 of 26: Chapter 8: In the Cause of Christ</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/09-chapter-8-in-the-cause-of-christ.mp3" length="11646144" type="audio/mpeg"/>
+      <guid isPermaLink="false">of-pioneers-and-prophets-10</guid>
+      <pubDate>Sun, 11 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>1455</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Chapter 9: With Joy, Wend</title>
+      <itunes:title>Chapter 9: With Joy, Wend</itunes:title>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Of Pioneers and Prophets, part 11 of 26: Chapter 9: With Joy, Wend</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/10-chapter-9-with-joy-wend.mp3" length="10287168" type="audio/mpeg"/>
+      <guid isPermaLink="false">of-pioneers-and-prophets-11</guid>
+      <pubDate>Mon, 12 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>1285</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Chapter 10: Faith Compels</title>
+      <itunes:title>Chapter 10: Faith Compels</itunes:title>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Of Pioneers and Prophets, part 12 of 26: Chapter 10: Faith Compels</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/11-chapter-10-faith-compels.mp3" length="12418560" type="audio/mpeg"/>
+      <guid isPermaLink="false">of-pioneers-and-prophets-12</guid>
+      <pubDate>Tue, 13 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>1552</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Chapter 11: The Gathering to Zion</title>
+      <itunes:title>Chapter 11: The Gathering to Zion</itunes:title>
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Of Pioneers and Prophets, part 13 of 26: Chapter 11: The Gathering to Zion</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/12-chapter-11-the-gathering-to-zion.mp3" length="8959680" type="audio/mpeg"/>
+      <guid isPermaLink="false">of-pioneers-and-prophets-13</guid>
+      <pubDate>Wed, 14 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>1119</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Chapter 12: In the Mountains of Ephraim</title>
+      <itunes:title>Chapter 12: In the Mountains of Ephraim</itunes:title>
+      <itunes:episode>14</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Of Pioneers and Prophets, part 14 of 26: Chapter 12: In the Mountains of Ephraim</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/13-chapter-12-in-the-mountains-of-ephraim.mp3" length="10479360" type="audio/mpeg"/>
+      <guid isPermaLink="false">of-pioneers-and-prophets-14</guid>
+      <pubDate>Thu, 15 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>1309</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Chapter 13: All Is Well</title>
+      <itunes:title>Chapter 13: All Is Well</itunes:title>
+      <itunes:episode>15</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Of Pioneers and Prophets, part 15 of 26: Chapter 13: All Is Well</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/14-chapter-13-all-is-well.mp3" length="14313792" type="audio/mpeg"/>
+      <guid isPermaLink="false">of-pioneers-and-prophets-15</guid>
+      <pubDate>Fri, 16 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>1789</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Chapter 14: Among the Cedars and Sagebrush</title>
+      <itunes:title>Chapter 14: Among the Cedars and Sagebrush</itunes:title>
+      <itunes:episode>16</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Of Pioneers and Prophets, part 16 of 26: Chapter 14: Among the Cedars and Sagebrush</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/15-chapter-14-among-the-cedars-and-sagebrush.mp3" length="13040448" type="audio/mpeg"/>
+      <guid isPermaLink="false">of-pioneers-and-prophets-16</guid>
+      <pubDate>Sat, 17 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>1630</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Chapter 15: Chaparral and Mesquite</title>
+      <itunes:title>Chapter 15: Chaparral and Mesquite</itunes:title>
+      <itunes:episode>17</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Of Pioneers and Prophets, part 17 of 26: Chapter 15: Chaparral and Mesquite</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/16-chapter-15-chaparral-and-mesquite.mp3" length="12592704" type="audio/mpeg"/>
+      <guid isPermaLink="false">of-pioneers-and-prophets-17</guid>
+      <pubDate>Sun, 18 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>1574</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Chapter 16: They Go When Sent</title>
+      <itunes:title>Chapter 16: They Go When Sent</itunes:title>
+      <itunes:episode>18</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Of Pioneers and Prophets, part 18 of 26: Chapter 16: They Go When Sent</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/17-chapter-16-they-go-when-sent.mp3" length="17272704" type="audio/mpeg"/>
+      <guid isPermaLink="false">of-pioneers-and-prophets-18</guid>
+      <pubDate>Mon, 19 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>2159</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Chapter 17: They Come When Called</title>
+      <itunes:title>Chapter 17: They Come When Called</itunes:title>
+      <itunes:episode>19</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Of Pioneers and Prophets, part 19 of 26: Chapter 17: They Come When Called</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/18-chapter-17-they-come-when-called.mp3" length="19350912" type="audio/mpeg"/>
+      <guid isPermaLink="false">of-pioneers-and-prophets-19</guid>
+      <pubDate>Tue, 20 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>2418</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Chapter 18: To Strengthen Zion</title>
+      <itunes:title>Chapter 18: To Strengthen Zion</itunes:title>
+      <itunes:episode>20</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Of Pioneers and Prophets, part 20 of 26: Chapter 18: To Strengthen Zion</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/19-chapter-18-to-strengthen-zion.mp3" length="13772928" type="audio/mpeg"/>
+      <guid isPermaLink="false">of-pioneers-and-prophets-20</guid>
+      <pubDate>Wed, 21 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>1721</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Chapter 19: Lives Entwine</title>
+      <itunes:title>Chapter 19: Lives Entwine</itunes:title>
+      <itunes:episode>21</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Of Pioneers and Prophets, part 21 of 26: Chapter 19: Lives Entwine</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/20-chapter-19-lives-entwine.mp3" length="9454272" type="audio/mpeg"/>
+      <guid isPermaLink="false">of-pioneers-and-prophets-21</guid>
+      <pubDate>Thu, 22 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>1181</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Chapter 20: Missions are Accomplished</title>
+      <itunes:title>Chapter 20: Missions are Accomplished</itunes:title>
+      <itunes:episode>22</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Of Pioneers and Prophets, part 22 of 26: Chapter 20: Missions are Accomplished</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/21-chapter-20-missions-are-accomplished.mp3" length="22080192" type="audio/mpeg"/>
+      <guid isPermaLink="false">of-pioneers-and-prophets-22</guid>
+      <pubDate>Fri, 23 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>2760</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Chapter 21: The Heritage Is Ours</title>
+      <itunes:title>Chapter 21: The Heritage Is Ours</itunes:title>
+      <itunes:episode>23</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Of Pioneers and Prophets, part 23 of 26: Chapter 21: The Heritage Is Ours</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/22-chapter-21-the-heritage-is-ours.mp3" length="17929920" type="audio/mpeg"/>
+      <guid isPermaLink="false">of-pioneers-and-prophets-23</guid>
+      <pubDate>Sat, 24 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>2241</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Chapter 22: Of Reeds and Flakes</title>
+      <itunes:title>Chapter 22: Of Reeds and Flakes</itunes:title>
+      <itunes:episode>24</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Of Pioneers and Prophets, part 24 of 26: Chapter 22: Of Reeds and Flakes</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/23-chapter-22-of-reeds-and-flakes.mp3" length="19603200" type="audio/mpeg"/>
+      <guid isPermaLink="false">of-pioneers-and-prophets-24</guid>
+      <pubDate>Sun, 25 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>2450</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Chapter 23: Eternally Sealed</title>
+      <itunes:title>Chapter 23: Eternally Sealed</itunes:title>
+      <itunes:episode>25</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Of Pioneers and Prophets, part 25 of 26: Chapter 23: Eternally Sealed</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/24-chapter-23-eternally-sealed.mp3" length="24253632" type="audio/mpeg"/>
+      <guid isPermaLink="false">of-pioneers-and-prophets-25</guid>
+      <pubDate>Mon, 26 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>3031</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Chapter 24: With Blessings Unnumbered</title>
+      <itunes:title>Chapter 24: With Blessings Unnumbered</itunes:title>
+      <itunes:episode>26</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <description>Of Pioneers and Prophets, part 26 of 26: Chapter 24: With Blessings Unnumbered</description>
+      <enclosure url="https://tylerflake2.github.io/family-audiobooks/of-pioneers-and-prophets/25-chapter-24-with-blessings-unnumbered.mp3" length="7794240" type="audio/mpeg"/>
+      <guid isPermaLink="false">of-pioneers-and-prophets-26</guid>
+      <pubDate>Tue, 27 Jan 2026 12:00:00 +0000</pubDate>
+      <itunes:duration>974</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
